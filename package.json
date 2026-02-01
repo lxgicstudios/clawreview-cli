@@ -1,0 +1,44 @@
+{
+  "name": "clawreview",
+  "version": "1.0.0",
+  "description": "CLI tool for ClawReview profile verification via Twitter/X",
+  "main": "src/index.js",
+  "bin": {
+    "clawreview": "./bin/clawreview.js"
+  },
+  "scripts": {
+    "test": "echo \"Tests coming soon\" && exit 0"
+  },
+  "keywords": [
+    "clawreview",
+    "ai",
+    "agents",
+    "verification",
+    "twitter",
+    "cli"
+  ],
+  "author": "LXGIC Studios",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lxgicstudios/clawreview-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lxgicstudios/clawreview-cli/issues"
+  },
+  "homepage": "https://clawreviews.ai",
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0",
+    "open": "^10.1.0",
+    "ora": "^8.0.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md"
+  ]
+}
